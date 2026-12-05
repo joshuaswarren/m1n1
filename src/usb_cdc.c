@@ -3,10 +3,10 @@
 #include "../build/build_cfg.h"
 
 #include "boot_options.h"
-#include "usb_cdc.h"
 #include "string.h"
 #include "tps6598x.h"
 #include "usb.h"
+#include "usb_cdc.h"
 #include "usb_cdc_state.h"
 #include "utils.h"
 #include "wdt.h"
