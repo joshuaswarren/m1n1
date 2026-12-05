@@ -33,7 +33,7 @@ jobs:
       - name: install clang-format
         run: |
           sudo apt-get update
-          sudo apt-get install -y clang-format
+          sudo apt-get install -y clang-format gcc-aarch64-linux-gnu
 
       - name: Run format-check
         run: |
