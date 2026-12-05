@@ -18,8 +18,6 @@ jobs:
             compiler: gcc
           - os: ubuntu-latest
             compiler: llvm
-          - os: macos-14
-            compiler: llvm-brew
           - os: macos-15
             compiler: llvm-brew
 
@@ -30,7 +28,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v7
         with:
-          python-version: '3.9'
+          python-version: '3.13'
 
       - name: Install python dependencies
         run: |

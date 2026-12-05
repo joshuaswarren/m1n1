@@ -3,8 +3,8 @@
 #include "../build/build_cfg.h"
 
 #include "usb.h"
-#include "boot_options.h"
 #include "adt.h"
+#include "boot_options.h"
 #include "dart.h"
 #include "i2c.h"
 #include "iodev.h"
