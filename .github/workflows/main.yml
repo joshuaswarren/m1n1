@@ -33,13 +33,13 @@ jobs:
       - name: install clang-format
         run: |
           sudo apt-get update
-          sudo apt-get install -y clang-format gcc-aarch64-linux-gnu
+          sudo apt-get install -y clang-format-20 gcc-aarch64-linux-gnu
 
       - name: Run format-check
         run: |
           . "$HOME/.cargo/env"
-          make format CLANG_FORMAT=clang-format
+          make format CLANG_FORMAT=clang-format-20
           git diff
           git reset --hard
-          make format-check CLANG_FORMAT=clang-format
+          make format-check CLANG_FORMAT=clang-format-20
           make rustfmt-check
